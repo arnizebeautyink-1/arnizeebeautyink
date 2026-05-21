@@ -1,0 +1,139 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+
+export default function BeautyInkWebsite() {
+  return (
+    <div className="min-h-screen bg-pink-50 text-gray-800">
+      {/* Page 1 - Hero */}
+      <section className="flex flex-col items-center justify-center text-center py-20 px-6 bg-gradient-to-b from-pink-100 to-pink-50">
+        <motion.h1 
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-4xl md:text-6xl font-bold"
+        >
+          Give yourself a little pampering
+        </motion.h1>
+        <p className="mt-4 text-lg">Relax, sit back, get your nails done—we got you!</p>
+        <Button className="mt-6 text-lg px-6 py-3 rounded-2xl">
+          Book An Appointment
+        </Button>
+      </section>
+
+      {/* Page 2 - About */}
+      <section className="py-16 px-6 max-w-4xl mx-auto text-center">
+        <h2 className="text-3xl font-semibold mb-4">
+          It's not just about exceptional nail care; it's about your wellbeing.
+        </h2>
+        <p className="text-gray-600">
+          At Beauty Ink, we focus on self-care, relaxation, and beauty. Our mission is to
+          give you a peaceful experience that makes you feel confident and renewed.
+        </p>
+      </section>
+
+      {/* Page 3 - Services */}
+      <section className="py-16 px-6 bg-white">
+        <h2 className="text-3xl font-bold text-center mb-10">Our Services</h2>
+        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Basic Pampering</h3>
+              <p>Mani and Pedi</p>
+              <p className="mt-2 text-pink-600">$20 and up</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Hand/Foot Spa</h3>
+              <p>Relaxing treatment</p>
+              <p className="mt-2 text-pink-600">$35 and up</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Shape and Polish</h3>
+              <p>Clean and stylish finish</p>
+              <p className="mt-2 text-pink-600">$25 and up</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Page 4 - Enhancements */}
+      <section className="py-16 px-6 bg-pink-50">
+        <h2 className="text-3xl font-bold text-center mb-10">Enhancements</h2>
+        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Gel Polish</h3>
+              <p className="mt-2 text-pink-600">$35 and up</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Paraffin Treatment</h3>
+              <p className="mt-2 text-pink-600">$20 and up</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-6 text-center">
+              <h3 className="font-semibold">Nail Art</h3>
+              <p className="mt-2 text-pink-600">$40 and up</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Promise Section */}
+      <section className="py-16 px-6 bg-white text-center">
+        <h2 className="text-3xl font-bold mb-6">What We Promise You</h2>
+        <ul className="space-y-2 text-gray-700">
+          <li>✔ Non-toxic products</li>
+          <li>✔ Clean and safe environment</li>
+          <li>✔ Trained technicians</li>
+        </ul>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-16 px-6 bg-pink-50">
+        <h2 className="text-3xl font-bold text-center mb-10">Kind Words From Our Clients</h2>
+        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          {[
+            "Fernando Camacho — tatuajes",
+            "PaoVela — uñas y pelo",
+            "NancySan — tatuajes, cejas y más"
+          ].map((t, i) => (
+            <Card key={i}>
+              <CardContent className="p-6 text-sm text-gray-600">
+                {t}
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section className="py-16 px-6 bg-white text-center">
+        <h2 className="text-3xl font-bold mb-4">We would love to hear from you!</h2>
+        <p className="text-gray-600">Arnaris Sanchez Martinez</p>
+        <p className="text-gray-600">📞 787-676-3149</p>
+        <p className="text-gray-600">📧 arnizebeauty.ink@gmail.com</p>
+        
+        <div className="mt-6 flex justify-center">
+          <a
+            href="https://wa.me/17876763149?text=Hi%20I%20would%20like%20to%20book%20an%20appointment%20at%20Beauty%20Ink"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Button className="bg-green-500 hover:bg-green-600 text-white text-lg px-6 py-3 rounded-2xl">
+              WhatsApp Booking
+            </Button>
+          </a>
+        </div>
+
+        <p className="mt-4 text-sm text-gray-500">This is an accessible establishment. Please reach out for accommodations.</p>
+      </section>
